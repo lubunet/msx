@@ -1,6 +1,6 @@
 {
     "name": "LUBU TV",
-    "version": "1.0.0",
-    "parameter": "menu:http://webplayer.lubunet.dpdns.org:19090/msx/api.php?a=menu&id={ID}",
+    "version": "1.1.0",
+    "parameter": "content:https://raw.githubusercontent.com/lubunet/msx/refs/heads/main/abrir.json",
     "welcome": "none"
 }
