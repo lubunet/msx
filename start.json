@@ -1,0 +1,6 @@
+{
+    "name": "LUBU TV",
+    "version": "1.0.0",
+    "parameter": "menu:http://webplayer.lubunet.dpdns.org:19090/msx/api.php?a=menu&id={ID}",
+    "welcome": "none"
+}
